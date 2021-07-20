@@ -2,6 +2,7 @@ You will need the following tools installed on your computer.
 
 * [Node.js](http://nodejs.org/) (with NPM)
 * [NPM](https://www.npmjs.com/get-npm)
+* [git](https://git-scm.com/)
 
 You should also be familiar with [TypeScript](https://www.typescriptlang.org/) which we use for this project.
 
