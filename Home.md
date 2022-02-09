@@ -10,9 +10,9 @@ Check out the table of contents to the right to find the topic you are looking f
 All sprint planning takes place on this board on the PWABuilder project repo. 
 
 ## General Notes:
-•Sprints start on the first of the month and end on the last day of the month.
-•Milestones are a great way for the team to work that span over multiple sprints.
-•If you are opening a bug/issue, please make sure to properly document the reproduction steps so that we can easily triage them. 
+* Sprints start on the first of the month and end on the last day of the month.
+* Milestones are a great way for the team to work that span over multiple sprints.
+* If you are opening a bug/issue, please make sure to properly document the reproduction steps so that we can easily triage them. 
 
 ## Labelling:
 Tagging plays a huge role in the organization of our sprints and tasks. Without proper tagging of a card your task will likely get lost ☹
@@ -31,10 +31,10 @@ December 2017 = 1712
 ## How we cost cards:
 The team typically categories tasks by T-shirt sizing them 
 Sizing structure can be found below:
-S = < 1 day worth of work
-M = 1-3 days’ worth of work
-L = 3-7 days’ worth of work
-XL = >7 days’ worth of work
+* S = < 1 day worth of work
+* M = 1-3 days’ worth of work
+* L = 3-7 days’ worth of work
+* XL = >7 days’ worth of work
 
 
 ## Useful Links:
