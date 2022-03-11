@@ -6,6 +6,7 @@ Please refer to the sidebar (on the right) for details on Contributing.
 
 
 ##Code of Conduct
+
 This project has adopted the [Microsoft Open Source Code of Conduct](https://opensource.microsoft.com/codeofconduct/). For more information see the [Code of Conduct FAQ](https://opensource.microsoft.com/codeofconduct/faq/) or contact [opencode@microsoft.com](opencode@microsoft.com) with any additional questions or comments.
 
 ##Contributing to PWABuilder
@@ -14,12 +15,14 @@ If you are not sure how you can contribute to the site, start with our issues. I
 
 
 Once you are ready to do your first contribution, follow these steps to get setup for contributing code to the PWABuilder!
-* Setup the development environment
-* Clone and build the project
-* Develop
-* Git workflow
-* Submitting a pull request and participating in code review
-* Quality assurance for new features
+
+* [Setup the development environment](#Setup-the-development-environment)
+* [Clone and build the project](#Clone-and-build-the-project)
+* [Develop](#Developing)
+* [Git workflow](#Git-workflow)
+* [Submitting a pull request and participating in code review](#Submitting-a-pull-request-and-participating-in-code-review)
+* [Quality assurance for new features](#Quality-assurance-for-new-features)
+
 For more advanced topic, see the nav bar on the right.
 
 ##Setup the development environment
