@@ -42,17 +42,16 @@ in your favorite shell, run npm install -g yarn
 ### Recommended
 * [VS Code](https://code.visualstudio.com/) (or your favorite code editor)
 
-    We also recommend to install the [workplace recommended extensions](https://github.com/microsoftgraph/microsoft-graph-toolkit/blob/main/.vscode/extensions.json) once you've opened the cloned project in vscode.
-
+   
 
 ## Clone and build the project
 
 1. Clone the repository and navigate to the project root.
 
     ```bash
-    > git clone https://github.com/microsoftgraph/microsoft-graph-toolkit
+    > git clone https://github.com/pwa-builder/PWABuilder
 
-    > cd microsoft-graph-toolkit
+    > cd PWABuilder
     ```
 
 1. Install all dependencies
