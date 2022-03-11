@@ -25,7 +25,7 @@ Once you are ready to do your first contribution, follow these steps to get setu
 
 For more advanced topic, see the nav bar on the right.
 
-##Setup the development environment
+## Setup the development environment
 
 Before cloning the repository, make sure you've installed the following prerequisites
 
@@ -39,11 +39,35 @@ nodejs v12 or nodejs v14 is supported.
 
 in your favorite shell, run npm install -g yarn
 
-Recommended
-[VS Code](https://code.visualstudio.com/) (or your favorite code editor)
+### Recommended
+* [VS Code](https://code.visualstudio.com/) (or your favorite code editor)
 
-We also recommend to install the workplace recommended extensions once you've opened the cloned project in vscode.
+    We also recommend to install the [workplace recommended extensions](https://github.com/microsoftgraph/microsoft-graph-toolkit/blob/main/.vscode/extensions.json) once you've opened the cloned project in vscode.
 
+
+## Clone and build the project
+
+1. Clone the repository and navigate to the project root.
+
+    ```bash
+    > git clone https://github.com/microsoftgraph/microsoft-graph-toolkit
+
+    > cd microsoft-graph-toolkit
+    ```
+
+1. Install all dependencies
+
+    ```bash
+    > yarn
+    ```
+
+1. Build the project
+
+    ```bash
+    > yarn build
+    ```
+
+> **NOTE** it will take few minutes to install all dependencies and build the project
 # Developing
 There are several ways to "run" the project and test your changes. All have pros and cons and you might find using a combination of these as you are developing and testing changes.
 ### 1. `yarn start`
