@@ -33,11 +33,10 @@ Before cloning the repository, make sure you've installed the following prerequi
 [Git (latest version)](https://git-scm.com/)
 
 [Node.JS](https://nodejs.org/)
-nodejs v12 or nodejs v14 is supported.
 
-[Yarn](https://yarnpkg.com/)
+[npm](https://www.npmjs.com/)
 
-in your favorite shell, run npm install -g yarn
+in your favorite shell, run npm install 
 
 ### Recommended
 * [VS Code](https://code.visualstudio.com/) (or your favorite code editor)
@@ -57,32 +56,32 @@ in your favorite shell, run npm install -g yarn
 1. Install all dependencies
 
     ```bash
-    > yarn
+    > npm install
     ```
 
 1. Build the project
 
     ```bash
-    > yarn build
+    > npm build
     ```
 
 > **NOTE** it will take few minutes to install all dependencies and build the project
 # Developing
 There are several ways to "run" the project and test your changes. All have pros and cons and you might find using a combination of these as you are developing and testing changes.
-### 1. `yarn start`
+### 1. `npm start`
 
 ```bash
-> yarn start
+> npm start
 ``` 
 
 The main start script will spin up a basic web server and open the browser pointing to the *index.html* in the root of the repo. This script will also start up the typescript compiler in watch mode which will reload the page as you are changing the code.
 
 You can use *index.html* while developing and this is, for most scenarios, the fastest way to see your changes. However, please **DO NOT** commit any changes to this file unless you've already discussed this with the maintainers. We'd like to keep the *index.html* file simple and clean which makes it easier to use for debugging.
 
-### 2. `yarn start:storybook`
+### 2. `npm start:storybook`
 
 ```bash
-> yarn start:storybook
+> npm start:storybook
 ```
 
 This script will launch storybook, the local version of mgt.dev. It will also watch for any changes to the source files and reload the story as you are working. See [Storybook](./Storybook) for how to use storybook for development.
