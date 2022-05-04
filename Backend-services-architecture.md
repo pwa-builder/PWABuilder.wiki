@@ -1,4 +1,4 @@
-PWABuilder calls many backend services to perform different functions on the site such as manifest fetching, service worker fetching, running tests and packing for various platforms.
+PWABuilder calls many backend services to perform different functions on the site such as manifest fetching, service worker fetching, running tests and packaging for various platforms.
 
 On a high level, this is a diagram depicting all the API calls made from PWABuilder to the services.
 
