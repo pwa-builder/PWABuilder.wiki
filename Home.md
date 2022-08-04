@@ -22,13 +22,8 @@ For example: April 2018 sprint would be under the tag 1804
 June 2020 = 2006
 December 2017 = 1712
 
-## Area Specific Label:
-### Area: Front_End, Accessibility, Android, Windows, iOS, Backend, Docs, Starter
-### Priority: 0,1,2,3
-### Needs: Attention, Author Attention, Design, Discussion, Documentation, Prototyping, Triage, Spec
-
-
 ## How we cost cards:
+
 The team typically categories tasks by T-shirt sizing them 
 Sizing structure can be found below:
 * S = < 1 day worth of work
