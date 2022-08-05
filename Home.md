@@ -6,24 +6,16 @@ Check out the table of contents to the right to find the topic you are looking f
 
 **Thank you for being an active contributor to the PWABuilder codebase. Below we have outlined how we plan sprints, tag tasks, and manage contributions.**
 
-[Link to Sprint Board](https://github.com/pwa-builder/PWABuilder/projects/4?fullscreen=true)
-All sprint planning takes place on this board on the PWABuilder project repo. 
+
+All sprint planning takes place on this [GitHub project](https://github.com/orgs/pwa-builder/projects/9)
 
 ## General Notes:
-* Sprints start on the first of the month and end on the last day of the month.
+* Sprints start on the first Tuesday or Thursday of the month and ends on the last day of the month.
 * Milestones are a great way for the team to work that span over multiple sprints.
-* If you are opening a bug/issue, please make sure to properly document the reproduction steps so that we can easily triage them. 
-
-## Labelling:
-Tagging plays a huge role in the organization of our sprints and tasks. Without proper tagging of a card your task will likely get lost ☹
-Adding a date task for the appropriate sprint:
-Tag format: last_two_digits_of_year+month 
-For example: April 2018 sprint would be under the tag 1804
-June 2020 = 2006
-December 2017 = 1712
+* If you are opening a bug/issue, please make sure to properly document the reproduction steps so that we can easily triage them.
+* If you want to take on an issue, simply comment on the issue and let us know.
 
 ## How we cost cards:
-
 The team typically categories tasks by T-shirt sizing them 
 Sizing structure can be found below:
 * S  = 1-3 days worth of work
@@ -33,5 +25,4 @@ Sizing structure can be found below:
 
 
 ## Useful Links:
-New to project management tooling/ Kanban boards on GitHub? Watch this video for some hands-on demos 
-[Link to Demo](https://www.youtube.com/watch?v=YxKhb3fxtsU&ab_channel=BrandanJones)
+New to project management tooling on GitHub? [Checkout the docs](https://docs.github.com/en/issues/planning-and-tracking-with-projects/learning-about-projects/about-projects)
