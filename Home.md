@@ -26,10 +26,10 @@ December 2017 = 1712
 
 The team typically categories tasks by T-shirt sizing them 
 Sizing structure can be found below:
-* S = < 1 day worth of work
-* M = 1-3 days’ worth of work
-* L = 3-7 days’ worth of work
-* XL = >7 days’ worth of work
+* S  = 1-3 days worth of work
+* M  = 1-2 weeks worth of work
+* L  = 1 month worth of work
+* XL = 2+ months worth of work
 
 
 ## Useful Links:
