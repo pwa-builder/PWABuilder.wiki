@@ -68,7 +68,7 @@ in your favorite shell, run npm install
 > **NOTE** it will take few minutes to install all dependencies and build the project
 # Developing
 There are several ways to "run" the project and test your changes. All have pros and cons and you might find using a combination of these as you are developing and testing changes.
-
+### 1. `npm start`
 
 ```bash
 > npm start
