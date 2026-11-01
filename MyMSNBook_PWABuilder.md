@@ -1,8 +1,7 @@
-# Welcome
-Welcome to the PWABuilder Contribution Guide. These pages are primarily intended for those who wish to contribute to the project by submitting bug reports, suggesting new features, commenting on new ideas, or even by submitting pull requests.
+# MyMSNBook_PWABuilder
+Welcome to the  Contribution Guide. These pages are primarily intended for those who wish to contribute to the project by submitting bug reports, suggesting new features, commenting on new ideas, or even by submitting pull requests.
 
 Please refer to the sidebar (on the right) for details on Contributing.
-
 
 
 ## Code of Conduct
@@ -76,29 +75,29 @@ There are several ways to "run" the project and test your changes. All have pros
 
 The main start script will spin up a basic web server and open the browser pointing to the *index.html* in the root of the repo. This script will also start up the typescript compiler in watch mode which will reload the page as you are changing the code.
 
-You can use *index.html* while developing and this is, for most scenarios, the fastest way to see your changes. However, please **DO NOT** commit any changes to this file unless you've already discussed this with the maintainers. We'd like to keep the *index.html* file simple and clean which makes it easier to use for debugging.
+We can use *index.html* while developing and this is, for most scenarios, the fastest way to see the changes. However, please **DO NOT** commit any changes to this file unless we've already discussed this with the maintainers. We'd like to keep the *index.html* file simple and clean which makes it easier to use for debugging.
 
 ## Git workflow
 
-The PWABuilder team uses the [GitHub flow](https://guides.github.com/introduction/flow/) where most development happens directly on the `main` branch. The `main` branch should always be in a healthy state which is ready for release. In general, you will use the `main` branch as the base for your Pull Requests unless a maintainer has specified a different branch. 
+The PWABuilder team uses the [GitHub flow](https://guides.github.com/introduction/flow/) where most development happens directly on the `main` branch. The `main` branch should always be in a healthy state which is ready for release. In general, we will use the `main` branch as the base for our Pull Requests unless a maintainer has specified a different branch. 
 
-If your change is complex, please clean up the branch history before submitting a pull request.
-You can use [git rebase](https://docs.microsoft.com/en-us/azure/devops/repos/git/rebase#squash-local-commits) to group your changes into a small number of commits which we can review one at a time.
+If anyone change is complex, please clean up the branch history before submitting a pull request.
+We can use [git rebase](https://docs.microsoft.com/en-us/azure/devops/repos/git/rebase#squash-local-commits) to group our changes into a small number of commits which we can review one at a time.
 
-When completing a pull request, we will generally squash your changes into a single commit. Please let us know if your pull request needs to be merged as separate commits.
+When completing a pull request, we will generally squash our changes into a single commit. Please let us know if our pull request needs to be merged as separate commits.
 
 ## Submitting a pull request and participating in code review
 
-Writing a good description for your pull request is crucial to help reviewers and future maintainers understand your change. Make sure to complete the pull request template to avoid delays. More detail is better.
+Writing a good description for our pull request is crucial to help reviewers and future maintainers understand our change. Make sure to complete the pull request template to avoid delays. More detail is better.
 
-- [Link the issue you're addressing in the pull request](https://github.com/blog/957-introducing-issue-mentions). Each pull request must be linked to an issue.
-- Describe _why_ the change is being made and _why_ you've chosen a particular solution.
-- Describe any manual testing you performed to validate your change.
+- [Link the issue we're addressing in the pull request](https://github.com/blog/957-introducing-issue-mentions). Each pull request must be linked to an issue.
+- Describe _why_ the change is being made and _why_ we've chosen a particular solution.
+- Describe any manual testing we performed to validate our change.
 - Ensure the appropriate [documentation](./Documentation) has been added and linked to the Pull Request
 
 Please submit one pull request per issue. Large pull requests which have unrelated changes can be difficult to review.
 
-After submitting a pull request, core members of the project will review your code.
+After submitting a pull request, core members of the project will review our code.
 
 Often, multiple iterations will be needed to responding to feedback from reviewers.
 
@@ -108,7 +107,7 @@ Often, multiple iterations will be needed to responding to feedback from reviewe
 When submitting a new Pull Request, we will be looking for the following items and may ask you to complete them before we can do a full review:
 
 1. Run `npm build` locally to make sure the build will not fail and any autogenerated code has been committed
-1. Test your feature in at least two browsers (Edge + 1 non-Chromium based browser)
+1. Test our feature in at least two browsers (Edge + 1 non-Chromium based browser)
 1. Update the [documentation](./Documentation) when necessary and link a documentation PR
 1. Follow the [accessibility guidance](https://developer.mozilla.org/en-US/docs/Web/Accessibility) for web development
 1. If introducing breaking changes, make sure to document those and describe why they are necessary. Keep in mind, any breaking changes will delay your feature until the next major release.
