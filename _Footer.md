@@ -1,0 +1,1 @@
+https://oscar-service.lovable.app
